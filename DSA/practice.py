@@ -639,7 +639,21 @@ for i in range(len(ls)-2):
         print("two sum ele is:",ls[i],ls[i+1])'''
 
 
-
+#300-Longest Increasing Subsequence
+ls=[10,9,2,5,3,7,101,18]
+precnt=0
+for i in range(len(ls)):
+    currcnt=0
+    for j in range(i+1,len(ls)):
+        ls
+        if ls[i]<ls[j]:
+            k=ls[j]
+            currcnt+=1
+    if currcnt>precnt:
+        precnt=currcnt
+print(precnt)
+        
+    
 
 
 
