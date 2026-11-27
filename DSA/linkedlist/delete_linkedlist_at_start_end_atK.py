@@ -39,7 +39,21 @@ class SingleLL:
                 count+=1
                 prev=temp
                 temp=temp.next
-            
+    def delete_using_value(self,value):
+        
+        prev=None
+        temp=self.head
+        if value == temp.data:
+            temp=self.head
+            self.head=temp.next
+        else:
+            while temp:
+                if value == temp.data:
+                    prev.next=prev.next.next
+                    break
+                prev=temp
+                temp=temp.next
+                
         
     def display(self):
         temp=self.head
@@ -66,8 +80,12 @@ print("after deletion of last  element")
 sll.delete_last()
 sll.display()
 print()
-print("after deletion at 3")
-sll.delete_at_k(3)
+print("after deletion using value")
+sll.delete_using_value(20)
+sll.display()
+print()
+print("after deletion at 5->60")
+sll.delete_at_k(5)
 sll.display()
 print()
 print("after deletion at 3")
