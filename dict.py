@@ -1,4 +1,5 @@
-name=["manu","sai","renu"]
+
+'''name=["manu","sai","renu"]
 course=["python","oracle","django"]
 dic={}
 
@@ -24,7 +25,10 @@ dic={}
 for i in range(len(name)):
     for j in range(0,i+1):
         dic[name[i]]=course[i]
-print(dic)
+print(dic)'''
+
+
+
         
         
         
